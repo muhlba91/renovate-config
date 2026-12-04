@@ -19,6 +19,9 @@
   "assignAutomerge": true,
   "automergeStrategy": "rebase",
   "platformAutomerge": true,
+  "postUpdateOptions": [
+    "gomodUpdateImportPaths"
+  ],
   "baseBranchPatterns": [
     "main"
   ],
