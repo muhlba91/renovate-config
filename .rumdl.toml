@@ -1,0 +1,4 @@
+[global]
+# Paragraphs are one line each (DOC-06).
+disable = ["MD013", "MD057"]
+exclude = ["LICENSE.md"]
