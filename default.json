@@ -82,6 +82,26 @@
         "**/.mise/**"
       ],
       "enabled": false
+    },
+    {
+      "description": "wait past Yarn 4's 1-day npmMinimalAgeGate so Renovate can update yarn.lock and CI installs succeed",
+      "matchManagers": [
+        "npm"
+      ],
+      "minimumReleaseAge": "2 days"
+    },
+    {
+      "description": "do not bump package.json resolutions across majors; they are targeted transitive fixes",
+      "matchManagers": [
+        "npm"
+      ],
+      "matchDepTypes": [
+        "resolutions"
+      ],
+      "matchUpdateTypes": [
+        "major"
+      ],
+      "enabled": false
     }
   ]
 }
